@@ -9,3 +9,8 @@
 - git add
 - git commit
 - git log
+- git diff
+
+## 下一步
+
+创建 GitHub 仓库，把本地代码推送上去。
